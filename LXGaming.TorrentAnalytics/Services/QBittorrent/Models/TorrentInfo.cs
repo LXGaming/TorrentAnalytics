@@ -207,6 +207,12 @@ public record TorrentInfo {
     [JsonPropertyName("share_limit_action")]
     public ShareLimitAction? ShareLimitAction { get; init; }
 
+    /// <remarks>
+    /// Added in 5.3.0
+    /// </remarks>
+    [JsonPropertyName("share_limits_mode")]
+    public ShareLimitsMode? ShareLimitsMode { get; init; }
+
     [JsonPropertyName("size")]
     public long Size { get; init; }
 
